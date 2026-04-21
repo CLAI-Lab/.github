@@ -1,0 +1,62 @@
+name: Feature Request / 功能建议
+description: Suggest an idea, enhancement, or new capability. / 提交功能建议、改进项或新能力需求。
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for sharing your idea. Please describe the context, the problem, and the expected value as clearly as possible.
+        欢迎提出功能建议。请尽量明确问题背景、目标和预期收益，便于评估优先级与实现方式。
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement / 需求背景
+      description: What problem are you facing, or why is this capability needed? / 你当前遇到了什么问题，或为什么需要这个能力？
+      placeholder: "Example: The current workflow requires repeated manual steps, a scenario is not supported, or the feature is hard to use. / 例如：当前流程中存在重复操作、某类场景无法覆盖、使用成本较高。"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution / 建议方案
+      description: Describe the feature or improvement you would like to see. / 描述你期望新增或改进的功能。
+      placeholder: "Example: Add a configuration option, provide a new API, or support a workflow or interaction pattern. / 例如：增加某个配置项、提供某种 API、支持某种交互或自动化流程。"
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered / 备选方案
+      description: Have you considered any alternative approaches or workarounds? / 你是否考虑过其他替代方案或 workaround？
+      placeholder: "Example: Existing workarounds and why they do not meet the need. / 例如：已有的替代方式、为什么不满足当前需求。"
+
+  - type: textarea
+    id: value
+    attributes:
+      label: Expected Value / 预期价值
+      description: What value would this bring, and for which users or scenarios? / 这个功能会为哪些用户或场景带来什么收益？
+      placeholder: "Example: Reduce manual work, lower the learning curve, improve compatibility, or make maintenance easier. / 例如：减少手工步骤、降低学习成本、提升兼容性、改善可维护性。"
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context / 补充信息
+      description: Any other context, mockups, examples, or screenshots. / 其他上下文、原型、示例链接、截图等。
+      placeholder: Optional details. / 可选补充。
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist / 提交前确认
+      options:
+        - label: I have searched existing issues and confirmed this is not a duplicate request. / 我已搜索现有 issue，确认这不是重复建议。
+          required: true
+        - label: I have explained the problem this request solves and the expected value. / 我已经说明了这个需求要解决的问题和预期收益。
+          required: true

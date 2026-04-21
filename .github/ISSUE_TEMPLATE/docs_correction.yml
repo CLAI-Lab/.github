@@ -1,0 +1,67 @@
+name: Documentation Correction / 文档纠错
+description: Report documentation errors, ambiguities, or missing content. / 反馈文档错误、歧义或缺失内容。
+title: "[Docs]: "
+labels:
+  - documentation
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the documentation. Use this form for typos, outdated guidance, broken examples, or missing content.
+        欢迎反馈文档问题。无论是错别字、描述错误、示例失效，还是内容缺失，都可以在这里提交。
+
+  - type: input
+    id: location
+    attributes:
+      label: Documentation Location / 文档位置
+      description: Provide the document URL, file path, or section name. / 请提供文档链接、文件路径或章节名称。
+      placeholder: "Example: README.md, docs/getting-started.md, or https://example.com/docs/xxx / 例如：README.md、docs/getting-started.md、https://example.com/docs/xxx"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue Type / 问题类型
+      description: Select the category that best matches the documentation issue. / 请选择最接近的问题类别。
+      options:
+        - Typo or wording issue / 错别字或表述问题
+        - Incorrect or outdated information / 信息错误或已过时
+        - Example code is wrong / 示例代码有误
+        - Missing content / 内容缺失
+        - Structure or readability issue / 结构或可读性问题
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: Current Problem / 当前内容的问题
+      description: Explain what is wrong and why it is confusing or misleading. / 请说明哪里有问题，以及为什么会造成误导或困惑。
+      placeholder: "Example: A command flag is wrong, version guidance is outdated, the text is inconsistent, or the example does not work. / 例如：命令参数写错、版本说明过时、前后描述不一致、示例无法运行。"
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested Fix / 建议修改
+      description: If you have a better version, please write it directly. / 如果你有更合适的改法，请直接写出来。
+      placeholder: Suggested wording, corrected commands, example code, or structure changes. / 可提供建议文案、修正后的命令、示例代码或结构调整建议。
+
+  - type: textarea
+    id: references
+    attributes:
+      label: References / 补充参考
+      description: Add any related issues, PRs, commits, screenshots, or external references. / 如有相关 issue、PR、提交记录、截图或外部参考链接，请附上。
+      placeholder: Optional references. / 可选补充。
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist / 提交前确认
+      options:
+        - label: I have confirmed this problem still exists in the current documentation. / 我已确认该问题在当前文档中仍然存在。
+          required: true
+        - label: I have provided a clear location and, where possible, a suggested correction. / 我已尽量提供明确的文档位置和修正建议。
+          required: true
